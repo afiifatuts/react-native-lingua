@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .typo__h1 {
+    font-family: "Poppins-Bold";
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 38px;
+    color: #001328;
+  }
+  .typo__h2 {
+    font-family: "Poppins-SemiBold";
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 31px;
+    color: #001328;
+  }
+  .typo__h3 {
+    font-family: "Poppins-SemiBold";
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 26px;
+    color: #001328;
+  }
+  .typo__h4 {
+    font-family: "Poppins-Medium";
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 22px;
+    color: #001328;
+  }
+  .typo__body-lg {
+    font-family: "Poppins-Regular";
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+    color: #001328;
+  }
+  .typo__body-md {
+    font-family: "Poppins-Regular";
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22px;
+    color: #001328;
+  }
+  .typo__body-sm {
+    font-family: "Poppins-Regular";
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 21px;
+    color: #001328;
+  }
+  .typo__caption {
+    font-family: "Poppins-Regular";
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 15px;
+    color: #6b7280;
+  }
+}
